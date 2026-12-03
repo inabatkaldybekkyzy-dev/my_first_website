@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Байланыс | Inabat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Inabat.</a>
+
+    <nav>
+        <a href="index.html" data-i18n="navHome">Басты бет</a>
+        <a href="about.html" data-i18n="navAbout">Мен туралы</a>
+        <a href="skills.html" data-i18n="navSkills">Дағдылар</a>
+        <a href="portfolio.html" data-i18n="navPortfolio">Жобалар</a>
+        <a href="contact.html" class="active" data-i18n="navContact">Байланыс</a>
+    </nav>
+
+    <div class="header-controls">
+        <select id="language">
+            <option value="kk">🇰🇿 Қазақша</option>
+            <option value="ru">🇷🇺 Русский</option>
+            <option value="en">🇬🇧 English</option>
+        </select>
+
+        <button class="theme-button" id="themeToggle">☾</button>
+    </div>
+</header>
+
+<main>
+    <section>
+        <p class="eyebrow">GET IN TOUCH</p>
+
+        <h1 data-i18n="contactTitle">Байланыс</h1>
+
+        <p data-i18n="contactDescription">
+            Сұрақтарыңыз немесе ұсыныстарыңыз болса, хабарласа аласыз.
+        </p>
+
+        <form>
+            <input
+                type="text"
+                name="name"
+                data-i18n-placeholder="contactName"
+                placeholder="Атыңыз"
+                required
+            >
+
+            <input
+                type="email"
+                name="email"
+                data-i18n-placeholder="contactEmail"
+                placeholder="Электрондық пошта"
+                required
+            >
+
+            <textarea
+                name="message"
+                data-i18n-placeholder="contactMessage"
+                placeholder="Хабарламаңыз"
+                required
+            ></textarea>
+
+            <button type="submit" class="button" data-i18n="contactButton">
+                Жіберу
+            </button>
+        </form>
+
+        <p style="margin-top:25px;">
+            Email:
+            <a href="mailto:inabat.kaldybekkyzy@narxoz.kz">
+                inabat.kaldybekkyzy@narxoz.kz
+            </a>
+        </p>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Inabat Kaldybekkyzy. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
